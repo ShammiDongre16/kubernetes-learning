@@ -1,0 +1,10 @@
+.minikube/
+.kube/
+.cache/
+*.tar
+*.lz4
+
+echo ".minikube/" >> .gitignore
+git add .gitignore
+git commit -m "Ignore minikube directory"
+.minikube/
